@@ -12,13 +12,8 @@
 [![Downloads month][badge-mdown]][down]
 [![Downloads all][badge-adown]][down]
 
-[![Conda version][badge-condav]][conda]
-[![Conda downloads][badge-condad]][conda]
-
 [badge-tests]: https://img.shields.io/github/actions/workflow/status/saezlab/gretapy/test.yaml?branch=main
 [badge-docs]: https://img.shields.io/readthedocs/gretapy
-[badge-condav]: https://img.shields.io/conda/vn/conda-forge/gretapy.svg
-[badge-condad]: https://img.shields.io/conda/dn/conda-forge/gretapy.svg
 [badge-issues]: https://img.shields.io/github/issues/saezlab/gretapy
 [badge-coverage]: https://codecov.io/gh/saezlab/gretapy/branch/main/graph/badge.svg
 [badge-pypi]: https://img.shields.io/pypi/v/gretapy.svg
@@ -54,13 +49,7 @@ pip install gretapy
 pip install gretapy[full]
 ```
 
-3. Install the latest stable version from [conda-forge][conda] using mamba or conda:
-
-```bash
-mamba create -n=greta conda-forge::gretapy
-```
-
-4. Install the latest development version:
+3. Install the latest development version:
 
 ```bash
 pip install git+https://github.com/saezlab/gretapy.git@main
@@ -88,5 +77,4 @@ If you found a bug, please use the [issue tracker][].
 [api documentation]: https://gretapy.readthedocs.io/en/latest/api.html
 [pypi]: https://pypi.org/project/gretapy
 [down]: https://pepy.tech/project/gretapy
-[conda]: https://anaconda.org/conda-forge/gretapy
 [codecoverage]: https://codecov.io/gh/saezlab/gretapy
