@@ -5,7 +5,11 @@ import mudata as mu
 import numpy as np
 import pandas as pd
 
-mu.set_options(pull_on_update=False)
+# mudata>=0.4 replaced set_options with a settings object
+if hasattr(mu, "settings"):
+    mu.settings.pull_on_update = False
+else:
+    mu.set_options(pull_on_update=False)
 
 # Hardcoded GRN with hg38-style coordinates
 # Some TF-target pairs have multiple CREs (e.g., PAX5->CD19, GATA3->CD3E, SPI1->CD14)
